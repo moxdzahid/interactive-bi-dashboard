@@ -15,6 +15,13 @@
 
 ---
 
+## 🚀 Live Dashboard
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://interactive-bi-dashboard-nffcgmtmxqbmae752frvnd.streamlit.app/)
+
+Explore the interactive Business Intelligence Dashboard
+with real-time filtering, dynamic KPIs, and visual analytics.
+
 ## 🎯 Overview
 
 A multi-page business intelligence application that brings customer retention, digital acquisition, regional market opportunities and checkout experiment analytics into a single interactive interface. Built using Streamlit, Pandas and Plotly, it enables users to explore key performance indicators, apply contextual filters and identify patterns through interactive visualizations.
